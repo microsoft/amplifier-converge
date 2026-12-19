@@ -8,6 +8,8 @@ Split when responsibilities, audiences, or decisions need separate attention. Fo
 
 The right altitude is the level at which people need to agree. A contract may name a protocol, an architecture, an exact setting, or a visual design when others rely on that choice. Keep the commitment and its reason easy to inspect; link deeper explanation. [Shared direction](../contracts/shared-direction-contract.md) governs deliberate choices and bets.
 
+When an agreement defines a replaceable boundary, apply a substitution test: could another conforming implementation satisfy every promised outcome without editing the vision or contract? If so, state the role, public interaction, observable guarantees, and failure behavior rather than naming a particular implementation. Sort named details by purpose: keep **commitments** (standards, security boundaries, compatibility targets, or deliberate product bets, with their scope and reason) and explicitly labeled **examples**; move **locators** (which repository or component fills the role today) to an inventory or map; and keep **evidence** (revisions, file paths, measurements) in linked evidence records or proposals. A single-product, compatibility, or platform-specific agreement need not invent interchangeable abstractions. The aim is to make real commitments precise without accidentally making today's implementation permanent.
+
 These examples illustrate possible project commitments, not requirements of the methodology:
 
 | Kind of commitment | Example and what to make explicit |
