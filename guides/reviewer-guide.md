@@ -25,6 +25,7 @@ Review the next proposed outcome, not just the documents in isolation. Identify 
 | Making a technology or architecture bet | What is chosen, why, where it applies, what remains uncertain, and what evidence would prompt reconsideration. |
 | Defining a shared client experience | Which interactions, settings, defaults, and visual details must match across platforms, and which may adapt. |
 | Reaching a shared boundary | What others rely on, when their agreement is needed, and who checks the combined result. |
+| Replacing or adding an implementation | Where interchangeability is intended, whether a conforming second implementation can satisfy the promise without editing the vision or contract or inheriting another implementation's internal shape or evidence log; where specificity is deliberate, whether its scope, reason, and supporting evidence are explicit rather than accidentally hardcoded. |
 | Losing a tool, worker, or confirmation | How to investigate, retain progress, and avoid duplicate effects. |
 | Hearing “done” | Which user journeys and combined behavior were checked, against which delivered version. |
 | Changing direction | How the agreement changes and affected work receives it. |
